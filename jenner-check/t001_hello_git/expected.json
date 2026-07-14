@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T15:27:13Z",
+  "_captured_run_id": "r_bd0521cb27124d74b5a2dc1a05a0de65",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Hello Git from SAS Enterprise Guide!",
+    "NOTE: Read 2 rows from DATALINES.",
+    "NOTE: Wrote work.sample (2 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
