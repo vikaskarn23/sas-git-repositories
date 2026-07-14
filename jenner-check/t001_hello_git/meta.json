@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hello_git",
+  "source_file": "programs/hello-git.sas",
+  "source_blob_sha": "f6e290747aee86bcd29d138b4400d3793ac9e027",
+  "source_commit": "6a646be57da7dba12efb369428926b74978fc1d9",
+  "notes": "Byte-identical copy of hello-git.sas: %put note, inline DATALINES DATA step (2 rows), PROC PRINT. Self-contained; no data files or path edits needed. autoexec only adds options obs=100."
+}
